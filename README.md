@@ -26,8 +26,8 @@ L2 SOC Analyst role focused on threat detection, log analysis, and incident resp
 Madurai, Tamil Nadu, India
 
 ## 🔗 Connect
-[
+
 
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthikeyan-blue)
 
-](https://www.linkedin.com/in/karthi-keyan-9042862bb)
+(https://www.linkedin.com/in/karthi-keyan-9042862bb)
