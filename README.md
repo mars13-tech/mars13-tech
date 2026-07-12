@@ -12,7 +12,7 @@
 $ cat karthikeyan.txt
 
 Name     : Karthikeyan
-Role     : SOC Analyst (Blue Team) — Targeting L2
+Role     : SOC Analyst (Blue Team) — Targeting L1
 Location : Madurai, Tamil Nadu, India
 Status   : Open to SOC Analyst Internships
 Focus    : Detection Engineering · Threat Hunting · GRC
