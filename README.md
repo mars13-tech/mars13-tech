@@ -1,33 +1,18 @@
-# Hi, I'm Karthikeyan 👋
+# 💫 About Me:
+# Hi, I'm Karthikeyan 👋<br><br>SOC Analyst in the Making | Blue Team | Detection Engineering | Threat Hunting<br><br>---<br><br>## 🎯 Goal<br><br>L1 SOC Analyst role focused on threat detection, log analysis, and incident response.<br><br>I don't just study security — I build labs, write detection rules, hunt threats,<br>and document everything publicly so the work speaks for itself.<br><br>---<br><br>## 🔧 Tools & Skills<br><br>| Category | Tools |<br>|---|---|<br>| **SIEM** | Elastic SIEM (ELK Stack) · Splunk Enterprise |<br>| **Detection** | KQL · SPL · MITRE ATT&CK · Sigma Rules |<br>| **Network** | Wireshark · Scapy · TCP/IP · DNS |<br>| **Frameworks** | NIST CSF 2.0 · SOC2 · DPDPA 2023 · ISO 27001 |<br>| **Languages** | Python · Bash |<br>| **OS** | Windows · Linux (Ubuntu) |<br>| **GRC** | Risk Registers · Gap Assessments · IR Policy · Vendor Risk |<br><br>---<br><br>## 🏗️ What I've Built<br><br>### 🔵 Home SOC Lab — Elastic SIEM<br>Real Windows endpoint telemetry ingested into Elastic SIEM.<br>Detection rules, KQL threat hunting, alert tuning, and 7 full investigations.<br>→ [home-soc-lab](https://github.com/mars13-tech/home-soc-lab)<br><br>---<br><br>### 🔵 Splunk SOC Detection — Brute Force and Lateral Movement<br>Full attack simulation across Kali Linux, Ubuntu, and Windows.<br>Detected every phase using Splunk SPL — brute force, compromise,<br>lateral movement, privilege escalation, process execution.<br>→ [splunk-soc-detection](https://github.com/mars13-tech/splunk-soc-detection)<br><br>---<br><br>### 🔵 Splunk Enterprise Home Lab<br>SPL fundamentals to threat hunting to correlation rule building.<br>Foundation for the splunk-soc-detection project.<br>→ [splunk-lab](https://github.com/mars13-tech/splunk-lab)<br><br>---<br><br>### 🔵 SOC-GRC Portfolio — CloudPay Scenario<br>Full GRC portfolio for a fictional Indian fintech (CloudPay).<br>NIST CSF 2.0 gap assessment, IR policy mapped to MITRE ATT&CK,<br>10-risk register with SOC detection methods, SOC2 audit checklist,<br>DPDPA 2023 compliance, vendor risk assessment across 7 vendors.<br>→ [soc-grc-portfolio](https://github.com/mars13-tech/soc-grc-portfolio)<br><br>---<br><br>### 🔵 SOC Journey — Learning Documentation<br>PCAP analysis reports, Windows Event ID cheatsheets,<br>networking and security concept references.<br>→ [soc-journey](https://github.com/mars13-tech/soc-journey)<br><br>---<br><br>### 🔵 Eagle Vision Scan — Network Recon Tool<br>Automated Bash recon tool — host discovery, port scanning,<br>DNS enumeration. Mapped to MITRE ATT&CK T1046.<br>→ [Eagle-Vision-Scan](https://github.com/mars13-tech/Eagle-Vision-Scan)<br><br>---<br><br>## 📊 MITRE ATT&CK Coverage Across Projects<br><br>| Technique | ID | Project |<br>|---|---|---|<br>| Brute Force: Password Guessing | T1110.001 | splunk-soc-detection · home-soc-lab |<br>| Valid Accounts | T1078 | splunk-soc-detection · home-soc-lab |<br>| Remote Services: SSH | T1021.004 | splunk-soc-detection |<br>| Command and Scripting: PowerShell | T1059.001 | home-soc-lab |<br>| Phishing: Spearphishing Attachment | T1566.001 | home-soc-lab |<br>| Signed Binary Proxy Execution | T1218 | home-soc-lab |<br>| Privilege Escalation | T1068 | splunk-soc-detection |<br>| Network Service Discovery | T1046 | Eagle-Vision-Scan |<br>| Supply Chain Compromise | T1195 | soc-grc-portfolio |<br><br>---<br><br>## 📍 Location<br><br>Madurai, Tamil Nadu, India — Open to SOC Analyst Internships<br><br>---<br><br>## 🔗 Connect<br><br>[<br><br>![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthikeyan-blue)<br><br>](https://www.linkedin.com/in/karthi-keyan-9042862bb)
 
-Cybersecurity Engineering Student (3rd Year) | Blue Team | SOC Analyst in the Making
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/karthi-keyan-9042862bb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:karthikeyan20th@gmail.com) 
+
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=mars13-tech &theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=mars13-tech &theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=mars13-tech &theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=mars13-tech &icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🎯 Goal
-L2 SOC Analyst role focused on threat detection, log analysis, and incident response.
-
-## 🔧 Tools & Skills
-- **SIEM:** Splunk · ELK Stack
-- **Network Analysis:** Wireshark · Scapy
-- **Frameworks:** MITRE ATT&CK · NIST CSF · SOC2
-- **Languages:** Python · Bash
-- **OS:** Windows · Linux
-
-## 📁 Featured Projects
-| Project | Description |
-|---|---|
-| [soc-journey](https://github.com/mars13-tech/soc-journey) | PCAP analysis reports, Windows Event ID cheatsheets, SOC notes |
-| [grc-soc2-portfolio](https://github.com/mars13-tech/grc-soc2-portfolio) | GRC portfolio — risk registers, gap assessments, audit templates |
-| [Eagle-Vision-Scan](https://github.com/mars13-tech/Eagle-Vision-Scan) | Automated network recon tool mapped to MITRE ATT&CK T1046 |
-| [Security-Header-Analyzer](https://github.com/mars13-tech/Security-Header-Analyzer) | Python tool to detect missing security headers |
-
-## 📍 Location
-Madurai, Tamil Nadu, India
-
-## 🔗 Connect
-
-
-![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthikeyan-blue)
-
-(https://www.linkedin.com/in/karthi-keyan-9042862bb)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
